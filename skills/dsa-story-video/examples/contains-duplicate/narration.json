@@ -1,0 +1,261 @@
+[
+ {
+  "scene": "story",
+  "beats": [
+   {
+    "id": "s01",
+    "say": "Imagine this. You are checking tickets at a concert gate. Every ticket has a number. But someone may have photocopied one.",
+    "caps": [
+     "Imagine this. You are checking tickets at a concert gate.",
+     "Every ticket has a number.",
+     "But someone may have photocopied one."
+    ],
+    "gap": 0.3
+   },
+   {
+    "id": "s02",
+    "say": "With five people in the queue, that is easy. One glance, and you spot the copy.",
+    "caps": [
+     "With 5 people in the queue, that is easy. One glance, and you spot the copy."
+    ],
+    "gap": 0.8
+   },
+   {
+    "id": "s03",
+    "say": "But here is the problem. What if a hundred thousand people are waiting?",
+    "caps": [
+     "But here is the problem.",
+     "What if 100,000 people are waiting?"
+    ],
+    "gap": 0.5
+   },
+   {
+    "id": "s04",
+    "say": "So how can you catch a copied ticket by looking at each one only once?",
+    "caps": [
+     "So how can you catch a copied ticket by looking at each one only once?"
+    ],
+    "gap": 1.0,
+    "speed": 1.05
+   }
+  ]
+ },
+ {
+  "scene": "problem",
+  "beats": [
+   {
+    "id": "s05",
+    "say": "This is Contains Duplicate, Leet code problem two hundred and seventeen. The ticket numbers are the array. Return true if any number appears twice, and false if every one is different.",
+    "caps": [
+     "This is Contains Duplicate, LeetCode #217.",
+     "The ticket numbers are the array.",
+     "Return true if any number appears twice,",
+     "and false if every one is different."
+    ],
+    "gap": 0.5
+   },
+   {
+    "id": "s06",
+    "say": "The slow checker compares each ticket with every ticket behind it. For this crowd, that is almost five billion comparisons.",
+    "caps": [
+     "The slow checker compares each ticket",
+     "with every ticket behind it.",
+     "For this crowd, almost 5 billion comparisons."
+    ],
+    "gap": 0.8
+   },
+   {
+    "id": "s07",
+    "say": "A smart checker asks a smaller question. When a ticket arrives, you don't care about the whole queue. You only care about one thing. Has this number already come in?",
+    "caps": [
+     "A smart checker asks a smaller question.",
+     "When a ticket arrives,",
+     "you don't care about the whole queue.",
+     "You only care about one thing.",
+     "Has this number already come in?"
+    ],
+    "gap": 1.5,
+    "speed": 0.95
+   }
+  ]
+ },
+ {
+  "scene": "walk",
+  "beats": [
+   {
+    "id": "s08",
+    "say": "So keep a tick sheet. Every time someone enters, tick their number.",
+    "caps": [
+     "So keep a tick sheet. Every time someone enters, tick their number."
+    ],
+    "gap": 0.8,
+    "speed": 0.95
+   },
+   {
+    "id": "s09",
+    "say": "First, fifty two. No tick, so tick it, and let them in.",
+    "caps": [
+     "First, 52. No tick, so tick it, and let them in."
+    ],
+    "gap": 0.8,
+    "speed": 0.95
+   },
+   {
+    "id": "s09b",
+    "say": "Next, seventeen. No tick, so tick it.",
+    "caps": [
+     "Next, 17. No tick, so tick it."
+    ],
+    "gap": 0.8,
+    "speed": 0.95
+   },
+   {
+    "id": "s09c",
+    "say": "Then eighty. No tick either.",
+    "caps": [
+     "Then 80. No tick either."
+    ],
+    "gap": 0.8,
+    "speed": 0.95
+   },
+   {
+    "id": "s09d",
+    "say": "And thirty four. All new, all ticked.",
+    "caps": [
+     "And 34. All new, all ticked."
+    ],
+    "gap": 1.0,
+    "speed": 0.95
+   },
+   {
+    "id": "s10",
+    "say": "The next ticket is seventeen. Before I say it, what happens?",
+    "caps": [
+     "The next ticket is 17.",
+     "Before I say it, what happens?"
+    ],
+    "gap": 3.0,
+    "speed": 0.95
+   },
+   {
+    "id": "s11",
+    "say": "Seventeen is already ticked. That is the copy. You stop the line and answer true.",
+    "caps": [
+     "17 is already ticked.",
+     "That is the copy.",
+     "You stop the line and answer true."
+    ],
+    "gap": 1.5,
+    "speed": 0.95
+   },
+   {
+    "id": "s12",
+    "say": "And if the whole queue walks in without a repeat, the answer is false.",
+    "caps": [
+     "And if the whole queue walks in without a repeat, the answer is false."
+    ],
+    "gap": 1.0,
+    "speed": 0.95
+   }
+  ]
+ },
+ {
+  "scene": "code",
+  "beats": [
+   {
+    "id": "s13",
+    "say": "In code, the tick sheet is called a set.",
+    "caps": [
+     "In code, the tick sheet is called a set."
+    ],
+    "gap": 0.9,
+    "speed": 0.95
+   },
+   {
+    "id": "s13b",
+    "say": "For each number, ask: is it already in the set?",
+    "caps": [
+     "For each number, ask: is it already in the set?"
+    ],
+    "gap": 0.9,
+    "speed": 0.95
+   },
+   {
+    "id": "s14",
+    "say": "If yes, return true.",
+    "caps": [
+     "If yes, return true."
+    ],
+    "gap": 0.9,
+    "speed": 0.95
+   },
+   {
+    "id": "s14b",
+    "say": "If not, add it.",
+    "caps": [
+     "If not, add it."
+    ],
+    "gap": 0.9,
+    "speed": 0.95
+   },
+   {
+    "id": "s14c",
+    "say": "When the loop ends, return false.",
+    "caps": [
+     "When the loop ends, return false."
+    ],
+    "gap": 2.2,
+    "speed": 0.95
+   },
+   {
+    "id": "s15",
+    "say": "One mistake to avoid. Don't use a list as your sheet. A list is searched one entry at a time, so with a hundred thousand different tickets, you are back to almost five billion comparisons.",
+    "caps": [
+     "One mistake to avoid.",
+     "Don't use a list as your sheet.",
+     "A list is searched one entry at a time,",
+     "so with 100,000 different tickets,",
+     "you are back to almost 5 billion comparisons."
+    ],
+    "gap": 1.2,
+    "speed": 1.0
+   },
+   {
+    "id": "s15b",
+    "say": "A set finds a number almost instantly.",
+    "caps": [
+     "A set finds a number almost instantly."
+    ],
+    "gap": 1.4,
+    "speed": 1.0
+   }
+  ]
+ },
+ {
+  "scene": "outro",
+  "beats": [
+   {
+    "id": "s16",
+    "say": "The slow way compares every pair. The set remembers, so one pass is enough. We spend some memory to save a lot of time.",
+    "caps": [
+     "The slow way compares every pair.",
+     "The set remembers, so one pass is enough.",
+     "We spend some memory to save a lot of time."
+    ],
+    "gap": 1.0,
+    "speed": 1.0
+   },
+   {
+    "id": "s17",
+    "say": "Whenever a problem asks, have I seen this before, reach for a set. Try it next on Valid Anagram, where you also count how many times, and tell me in the comments how you solved it.",
+    "caps": [
+     "Whenever a problem asks “have I seen this before”, reach for a set.",
+     "Try it next on Valid Anagram,",
+     "where you also count how many times,",
+     "and tell me in the comments how you solved it."
+    ],
+    "gap": 0.3
+   }
+  ]
+ }
+]

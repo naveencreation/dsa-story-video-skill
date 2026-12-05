@@ -1,0 +1,8 @@
+node_modules/
+renders/
+.hyperframes/
+snapshots/
+frames/
+assets/voice/
+check.log
+render.log

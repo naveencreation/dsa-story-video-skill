@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# generated videos and their parts
+video-*/
+*.mp4
+*.mp3
+*.wav
+renders/
+frames/
+.hyperframes/

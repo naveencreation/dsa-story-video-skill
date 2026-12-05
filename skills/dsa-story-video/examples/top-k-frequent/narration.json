@@ -1,0 +1,295 @@
+[
+ {
+  "scene": "story",
+  "beats": [
+   {
+    "id": "s01",
+    "say": "Imagine this. You are the DJ tonight, and song requests keep landing on your desk. You only have time to play the most requested ones.",
+    "caps": [
+     "Imagine this. You are the DJ tonight,",
+     "and song requests keep landing on your desk.",
+     "You only have time to play the most requested ones."
+    ]
+   },
+   {
+    "id": "s02",
+    "say": "With six slips, that is easy. Song one was asked three times, song two twice, song three once. Play one and two.",
+    "caps": [
+     "With 6 slips, that is easy.",
+     "Song 1 was asked 3 times, song 2 twice,",
+     "song 3 once. Play 1 and 2."
+    ],
+    "speed": 1.0,
+    "gap": 0.8
+   },
+   {
+    "id": "s03",
+    "say": "But here is the problem. What if there are a hundred thousand slips?",
+    "caps": [
+     "But here is the problem.",
+     "What if there are 100,000 slips?"
+    ]
+   },
+   {
+    "id": "s04",
+    "say": "So how can you find the favourites without sorting all the songs?",
+    "caps": [
+     "So how can you find the favourites without sorting all the songs?"
+    ],
+    "speed": 1.05,
+    "gap": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "problem",
+  "beats": [
+   {
+    "id": "s05",
+    "say": "This is Top K Frequent Elements, LeetCode problem three hundred and forty seven. You get a list of numbers and a number k. Return the k numbers that appear most often.",
+    "caps": [
+     "This is Top K Frequent Elements, LeetCode problem 347.",
+     "You get a list of numbers and a number k.",
+     "Return the k numbers that appear most often."
+    ],
+    "gap": 0.8
+   },
+   {
+    "id": "s06",
+    "say": "The usual way counts every song, then sorts them all by count. But you only need the top few. Putting every other song in order is wasted work.",
+    "caps": [
+     "The usual way counts every song,",
+     "then sorts them all by count.",
+     "But you only need the top few.",
+     "Putting every other song in order is wasted work."
+    ],
+    "gap": 0.8
+   },
+   {
+    "id": "s07",
+    "say": "Here is a better idea. A song can never be requested more times than there are slips. So the counts have a limit.",
+    "caps": [
+     "Here is a better idea.",
+     "A song can never be requested more times than there are slips.",
+     "So the counts have a limit."
+    ],
+    "speed": 0.95,
+    "gap": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "walk",
+  "beats": [
+   {
+    "id": "s08",
+    "say": "So build a staircase, with one step for every possible count.",
+    "caps": [
+     "So build a staircase, with one step for every possible count."
+    ],
+    "speed": 0.95,
+    "gap": 1.0
+   },
+   {
+    "id": "s09",
+    "say": "First, tally the slips. Song one, three.",
+    "caps": [
+     "First, tally the slips. Song 1: 3."
+    ],
+    "speed": 0.9,
+    "gap": 0.6
+   },
+   {
+    "id": "s09b",
+    "say": "Song two, two.",
+    "caps": [
+     "Song 2: 2."
+    ],
+    "speed": 0.9,
+    "gap": 0.7
+   },
+   {
+    "id": "s09c",
+    "say": "Song three, one.",
+    "caps": [
+     "Song 3: 1."
+    ],
+    "speed": 0.9,
+    "gap": 1.0
+   },
+   {
+    "id": "s10",
+    "say": "Now the count decides the step. Song one was asked three times, so it stands on step three.",
+    "caps": [
+     "Now the count decides the step.",
+     "Song 1 was asked 3 times, so it stands on step 3."
+    ],
+    "speed": 0.95,
+    "gap": 1.0
+   },
+   {
+    "id": "s11",
+    "say": "Song two goes to step two.",
+    "caps": [
+     "Song 2 goes to step 2."
+    ],
+    "speed": 0.9,
+    "gap": 0.9
+   },
+   {
+    "id": "s12",
+    "say": "Song three goes to step one.",
+    "caps": [
+     "Song 3 goes to step 1."
+    ],
+    "speed": 0.9,
+    "gap": 1.0
+   },
+   {
+    "id": "s13",
+    "say": "Now read the staircase from the top. Steps six, five and four are empty.",
+    "caps": [
+     "Now read the staircase from the top.",
+     "Steps 6, 5 and 4 are empty."
+    ],
+    "speed": 0.95,
+    "gap": 0.9
+   },
+   {
+    "id": "s14",
+    "say": "Step three holds song one. That is your first winner.",
+    "caps": [
+     "Step 3 holds song 1.",
+     "That is your first winner."
+    ],
+    "speed": 0.95,
+    "gap": 1.0
+   },
+   {
+    "id": "s15",
+    "say": "You need two songs. Before I say it, which comes next?",
+    "caps": [
+     "You need 2 songs. Before I say it, which comes next?"
+    ],
+    "speed": 0.95,
+    "gap": 3.0
+   },
+   {
+    "id": "s16",
+    "say": "Step two, song two. The playlist is full, so stop. Nothing was ever sorted.",
+    "caps": [
+     "Step 2, song 2.",
+     "The playlist is full, so stop.",
+     "Nothing was ever sorted."
+    ],
+    "speed": 0.95,
+    "gap": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "code",
+  "beats": [
+   {
+    "id": "s17",
+    "say": "In code, first count every number.",
+    "caps": [
+     "In code, first count every number."
+    ],
+    "speed": 0.95,
+    "gap": 0.9
+   },
+   {
+    "id": "s18",
+    "say": "The staircase is a list of lists, one for each count.",
+    "caps": [
+     "The staircase is a list of lists, one for each count."
+    ],
+    "speed": 0.95,
+    "gap": 1.2
+   },
+   {
+    "id": "s19",
+    "say": "Put each number on the step that matches its count.",
+    "caps": [
+     "Put each number on the step that matches its count."
+    ],
+    "speed": 0.95,
+    "gap": 1.2
+   },
+   {
+    "id": "s20",
+    "say": "Then walk from the highest step down, collecting numbers.",
+    "caps": [
+     "Then walk from the highest step down, collecting numbers."
+    ],
+    "speed": 0.95,
+    "gap": 0.9
+   },
+   {
+    "id": "s21",
+    "say": "As soon as you have k of them, return.",
+    "caps": [
+     "As soon as you have k of them, return."
+    ],
+    "speed": 0.95,
+    "gap": 2.0
+   },
+   {
+    "id": "s22",
+    "say": "One mistake to avoid. Don't build only as many steps as there are slips, starting from zero.",
+    "caps": [
+     "One mistake to avoid. Don't build only as many steps",
+     "as there are slips, starting from zero."
+    ],
+    "speed": 1.0,
+    "gap": 1.2
+   },
+   {
+    "id": "s23",
+    "say": "Say all three slips ask for song seven. It belongs on step three, and that step is missing.",
+    "caps": [
+     "Say all 3 slips ask for song 7.",
+     "It belongs on step 3, and that step is missing."
+    ],
+    "speed": 0.95,
+    "gap": 0.9
+   },
+   {
+    "id": "s24",
+    "say": "So add one extra step.",
+    "caps": [
+     "So add one extra step."
+    ],
+    "speed": 0.95,
+    "gap": 1.2
+   }
+  ]
+ },
+ {
+  "scene": "outro",
+  "beats": [
+   {
+    "id": "s25",
+    "say": "Sorting puts everything in order. The staircase skips that, because the count is already the position. We spend a little memory to save time.",
+    "caps": [
+     "Sorting puts everything in order.",
+     "The staircase skips that,",
+     "because the count is already the position.",
+     "We spend a little memory to save time."
+    ],
+    "speed": 1.0,
+    "gap": 1.0
+   },
+   {
+    "id": "s26",
+    "say": "When a count or a score has a small limit, use it as a position. Try it next on Product of Array Except Self, and tell me in the comments how you solved this one.",
+    "caps": [
+     "When a count or a score has a small limit, use it as a position.",
+     "Try it next on Product of Array Except Self,",
+     "and tell me in the comments how you solved this one."
+    ]
+   }
+  ]
+ }
+]

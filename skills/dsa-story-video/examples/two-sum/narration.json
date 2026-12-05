@@ -1,0 +1,31 @@
+[
+ {"scene":"story","beats":[
+  {"id":"s01","say":"Imagine this. You have a gift card worth nine hundred rupees. The rule is simple: buy exactly two items, and spend every rupee.","caps":["Imagine this. You have a gift card worth ₹900.","The rule is simple: buy exactly two items,","and spend every rupee."]},
+  {"id":"s02","say":"With five items, that is easy. You look around, and in a few seconds, you find them.","caps":["With five items, that is easy.","You look around, and in a few seconds, you find them."]},
+  {"id":"s03","say":"But here is the problem. What if the shop has ten thousand items? Trying every pair means almost fifty million checks.","caps":["But here is the problem.","What if the shop has 10,000 items?","Trying every pair means almost 50 million checks."]},
+  {"id":"s04","say":"So how can you find the pair, by walking past each item only once?","gap":0.8,"caps":["So how can you find the pair,","by walking past each item only once?"]}
+ ]},
+ {"scene":"problem","beats":[
+  {"id":"s05","say":"This is Two Sum, Leet code problem number one. The prices are the array, the card is the target, and you return the two shelf numbers.","caps":["This is Two Sum, LeetCode problem number 1.","The prices are the array, the card is the target,","and you return the two shelf numbers."]},
+  {"id":"s06","say":"The slow shopper picks up an item, and walks the whole shop looking for a partner. Then does it again for the next item, and the next.","caps":["The slow shopper picks up an item,","and walks the whole shop looking for a partner.","Then does it again for the next item, and the next."]},
+  {"id":"s07","say":"A smart shopper asks a different question. Holding the seven hundred item, you don't need to search for just any partner. You need one exact price. Nine hundred, minus seven hundred. Two hundred.","caps":["A smart shopper asks a different question.","Holding the ₹700 item, you don't need just any partner.","You need one exact price. 900 − 700. ₹200."]},
+  {"id":"s08","say":"So the only question is: have I already seen a two hundred?","gap":0.8,"caps":["So the only question is: have I already seen a ₹200?"]}
+ ]},
+ {"scene":"walk","beats":[
+  {"id":"s09","say":"To answer that, carry a notebook. Write down every price you pass, and its shelf number.","caps":["To answer that, carry a notebook.","Write down every price you pass, and its shelf number."]},
+  {"id":"s10","say":"Shelf zero, eight hundred. You need one hundred. Not in your notebook, so write down eight hundred.","caps":["Shelf 0, ₹800. You need ₹100.","Not in your notebook, so write down ₹800."]},
+  {"id":"s11","say":"Next, eleven hundred. That is already over the card. Write it down, and move on. Then three hundred. You need six hundred. Not there. Write it.","caps":["Next, ₹1,100. That is already over the card.","Write it down, and move on.","Then ₹300. You need ₹600. Not there. Write it."]},
+  {"id":"s12","say":"Shelf three, two hundred. You need seven hundred. Not yet. Write it.","caps":["Shelf 3, ₹200. You need ₹700. Not yet. Write it."]},
+  {"id":"s13","say":"Now you reach the seven hundred item. Before I say it, what happens?","gap":3,"caps":["Now you reach the ₹700 item.","Before I say it, what happens?"]},
+  {"id":"s14","say":"You need two hundred. You check the notebook, and there it is, on shelf three. Shelves three and four. Done, in a single walk.","gap":0.8,"caps":["You need ₹200. You check the notebook,","and there it is, on shelf 3.","Shelves 3 and 4. Done, in a single walk."]}
+ ]},
+ {"scene":"code","beats":[
+  {"id":"s15","say":"That notebook is called a hash map, and the whole story is a few lines of code. Look at the price, and work out what is missing.","caps":["That notebook is called a hash map,","and the whole story is a few lines of code.","Look at the price, and work out what is missing."]},
+  {"id":"s16","say":"If it is in the notebook, return both shelves. If not, write the current one down.","caps":["If it is in the notebook, return both shelves.","If not, write the current one down."]},
+  {"id":"s17","say":"One mistake to avoid. Say the card is six hundred, and the first item costs three hundred. If you write it down before checking, you will match it with itself, and buy one item twice. So check first, then write.","caps":["One mistake to avoid. Say the card is ₹600,","and the first item costs ₹300.","If you write it down before checking,","you will match it with itself, and buy one item twice.","So check first, then write."]}
+ ]},
+ {"scene":"outro","beats":[
+  {"id":"s18","say":"The slow way checks every pair. The notebook remembers, so one walk is enough. We spend some memory, to save a lot of time.","caps":["The slow way checks every pair.","The notebook remembers, so one walk is enough.","We spend some memory, to save a lot of time."]},
+  {"id":"s19","say":"And whenever a problem makes you ask, have I seen this before, think of this notebook. Try it next on Contains Duplicate, and tell me in the comments how you solved it.","caps":["And whenever a problem makes you ask,","“have I seen this before?”, think of this notebook.","Try it next on Contains Duplicate,","and tell me in the comments how you solved it."]}
+ ]}
+]

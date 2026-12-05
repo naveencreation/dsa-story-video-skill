@@ -1,0 +1,9 @@
+[
+  { "scene": "story", "beats": [
+    { "id": "s01", "say": "Imagine this. You have five locked boxes, and only one key.", "caps": ["Imagine this. You have 5 locked boxes, and only 1 key."] },
+    { "id": "s02", "say": "But here is the problem. Which box does it open?", "caps": ["But here is the problem. Which box does it open?"], "gap": 3.0 }
+  ]},
+  { "scene": "outro", "beats": [
+    { "id": "s03", "say": "Replace this starter story with your own script." }
+  ]}
+]
