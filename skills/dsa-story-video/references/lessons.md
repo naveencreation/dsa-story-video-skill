@@ -20,6 +20,22 @@ If nothing was learned, say so and change nothing.
 
 ## Log
 
+### Product of Array Except Self (LeetCode 238), made by Antigravity CLI, video approved 2026-12-05
+
+First run of the skill in another agent, with a reviewer checking each stage.
+
+| Seen or said | Change | Basis |
+|---|---|---|
+| It installed, followed the stages, waited for approval and rendered the video; owner: "it is good" | None | owner |
+| First analogy was the array problem relabelled | Show the four test answers (`research.md`) | seen |
+| Statement came from a web search summary | Say the source (`research.md`) | seen |
+| Unclear referents and an unexplained word in the script | Script checklist | seen |
+| Storyboard and script gave away the guess; wrong and right pictures looked the same | Checks in `script.md` and `animation.md` | seen |
+| It guessed an unsuitable next problem | Series order in `SKILL.md` | seen |
+| Final video: mistake caption says "writes 2" a few seconds before the note shows 2; tally box sits far from the walking figure, unlike the storyboard | Covered by the wrong-and-right rule; compare film with storyboard | seen |
+
+Not tested: whether the agent does as well without a reviewer. No example added.
+
 ### Top K Frequent Elements (LeetCode 347), video approved 2026-12-03
 
 | Seen or said | Change | Basis |

@@ -17,6 +17,10 @@ Turns one coding problem into a short video that tells a story: an everyday situ
 
 English, AI voice `af_heart`, 2 to 3 minutes, Python code, slower speech and longer pauses at learning moments (`references/production.md`, Pacing). These were chosen by the channel owner; follow any different instruction. Other voices: set `TTS_VOICE` (for example `am_michael`). Kokoro here covers English; another language needs a different voice engine or a recording.
 
+## Series order
+
+The channel follows a topic path: Contains Duplicate, Valid Anagram, Two Sum, Group Anagrams, Top K Frequent Elements, Product of Array Except Self, then Valid Sudoku (36). Take the "next" problem in the ending from this list. If the list has run out, ask.
+
 ## Stages and approval
 
 Each stage ends by showing the user something and waiting. Changing a script costs seconds; changing a finished animation costs a render and a lot of work. If the user explicitly asks for the final video without stopping, run all stages and list the choices you made.

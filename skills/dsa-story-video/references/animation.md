@@ -56,6 +56,8 @@ Rules that matter, most learned from broken frames:
 
 ## Teach with the picture
 
+- **Nothing reveals the guess early.** Check the problem frame (show the output as `?`) and every side example.
+- **Wrong and right must look different** in the value the mistake changes, and the wrong value must appear when it is said.
 - **Show how the key object is built, not only the result.** If the idea is a label, key, notebook entry or stack, animate one example being made from the input, step by step, in time with the words. Group Anagrams first showed `a1 e1 t1` appearing by itself and had to be redone.
 - **Connect the story object to the code object.** If the code stores something in another form (26 counts for the label `a1 e1 t1`), show that form next to the code, filled with the same example.
 - **Show the mistake with real inputs** (the actual letters), and say when the mistake would happen if the on-screen code does not do it.

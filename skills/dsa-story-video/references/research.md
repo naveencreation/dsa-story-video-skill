@@ -34,6 +34,11 @@ A yt-dlp warning about a missing JavaScript runtime is harmless if results and t
 | Binary search | Guessing a page number in a book |
 | Trees and graphs | Family tree, city roads |
 
+## In the research summary
+
+- Show the analogy's four test answers, not only the analogy. If a non-programmer would not see why anyone wants the result, propose another.
+- Say where the statement came from. A web search summary is not the problem page; say that, and record it in `STATUS.md`.
+
 ## Earlier findings (late 2026, transcripts and web articles only)
 
 - Popular videos restate the problem with a small example and show a simple solution before the best one.

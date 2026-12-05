@@ -38,6 +38,9 @@ Check these, because each was missed once:
 - Is there a narration line for **building** the key object from one input, not only naming it?
 - Does a line, or the picture, connect the story object to the code's data structure?
 - Can the mistake be followed by ear, and does the script say why it applies?
+- Is every "it", "one" and bare number clear by ear? Name the thing ("the note on shirts says two", not "shirts, holding two").
+- Is each word the script relies on (tally, note) explained when first used?
+- Does any earlier line or picture state the answer to the guess? Check examples and edge cases too: a zero case once gave the same number as the guess.
 
 ## Show it
 
